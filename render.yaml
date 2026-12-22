@@ -1,8 +1,10 @@
-# TS: 2026-08-29 07:50 ET
+# TS: 2026-12-22 09:54 ET
 
 databases:
   - name: next-years-monsters-db
-    plan: free
+    plan: 0.1c-256mb
+    diskSizeGB: 5
+    storageAutoscalingEnabled: false
     region: virginia
     ipAllowList: []
 
