@@ -47,8 +47,14 @@ function removeMigrationTransactionWrapper(content: string): string {
     }
   }
 
+  // applyMigration owns the transaction, including the migration ledger write.
+  // Some existing migrations omit both wrappers; keep their SQL and checksums unchanged.
+  if (beginIndex < 0 && commitIndex < 0) {
+    return content;
+  }
+
   if (beginIndex < 0 || commitIndex < 0 || commitIndex <= beginIndex) {
-    throw new Error("Migration must contain a top-level BEGIN; and COMMIT; wrapper.");
+    throw new Error("Migration transaction wrapper is incomplete or out of order.");
   }
 
   return lines
