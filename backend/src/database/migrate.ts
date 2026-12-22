@@ -1,4 +1,4 @@
-// TS: 2026-08-02 15:46 ET
+// TS: 2026-12-22 10:00 ET
 
 import { createHash } from "node:crypto";
 import { readdir, readFile } from "node:fs/promises";
@@ -62,7 +62,8 @@ async function loadMigrationFiles(): Promise<readonly string[]> {
   return entries
     .filter((entry) => entry.isFile() && /^\d+_.+\.sql$/.test(entry.name))
     .map((entry) => entry.name)
-    .sort((left, right) => left.localeCompare(right));
+    // Sort migration sequence numbers numerically: 999 must precede 1000.
+    .sort((left, right) => Number.parseInt(left, 10) - Number.parseInt(right, 10) || left.localeCompare(right));
 }
 
 async function ensureMigrationTable(client: DatabaseClient): Promise<void> {
