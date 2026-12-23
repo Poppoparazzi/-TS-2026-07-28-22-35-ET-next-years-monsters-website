@@ -1,9 +1,9 @@
 {
-  "recordedAt": "2026-12-23T15:44:01.469Z",
+  "recordedAt": "2026-12-23T16:34:28.602Z",
   "productionReachable": true,
   "productionReadError": null,
-  "lastAttemptedAt": "2026-12-23T15:44:01.474Z",
-  "lastVerifiedRecordedAt": "2026-12-23T15:44:01.469Z",
+  "lastAttemptedAt": "2026-12-23T16:34:28.961Z",
+  "lastVerifiedRecordedAt": "2026-12-23T16:34:28.602Z",
   "healthStatus": 200,
   "universeStatus": 200,
   "startupStatus": 200,
@@ -21,27 +21,113 @@
   "fullyCompleteCount": 1205,
   "firstMilestone": 500,
   "longRangeTarget": 5000,
-  "previousRatingCompleteCount": 1140,
-  "previousQuoteCompleteCount": 1140,
-  "ratingDelta": 65,
-  "quoteDelta": 65,
-  "ratingPerQuoteDelta": 1,
+  "previousRatingCompleteCount": 1205,
+  "previousQuoteCompleteCount": 1205,
+  "ratingDelta": 0,
+  "quoteDelta": 0,
+  "ratingPerQuoteDelta": null,
   "milestoneRegression": false,
-  "postMilestoneNoProgressStreak": 0,
+  "postMilestoneNoProgressStreak": 1,
   "postMilestoneStall": false,
   "postMilestoneStallThreshold": 3,
   "deployedCommit": "3a286d874494252ef23b05db9895277c43f7830b",
-  "repositoryHeadCommit": "fef93643be6cadef41c385b662966d23fd5e0ec1",
+  "repositoryHeadCommit": "20d69066a46e3f1a9e6b6f80af4e0cf6b4f566b1",
   "backendDeployTargetCommit": "3a286d874494252ef23b05db9895277c43f7830b",
   "currentMainCommit": "3a286d874494252ef23b05db9895277c43f7830b",
   "staleDeployment": false,
   "ratingRecoveryDisabled": false,
   "needsRecovery": false,
   "ratingJob": {
-    "state": "pending",
-    "startedAt": null,
-    "completedAt": null,
-    "summary": null,
+    "state": "completed",
+    "startedAt": "2026-12-23T16:29:47.930Z",
+    "completedAt": "2026-12-23T16:34:25.339Z",
+    "summary": {
+      "status": "partial",
+      "desiredTargetCount": 5000,
+      "alreadyRatedCount": 1205,
+      "remainingTargetCount": 3795,
+      "targetCount": 3795,
+      "candidateLimit": 5000,
+      "totalCandidatesExamined": 11,
+      "ratedCount": 0,
+      "protectedMustRepairCount": 2,
+      "replaceableCount": 8,
+      "replacementsAttempted": 8,
+      "finalUsableUniverse": 0,
+      "protectedMustRepair": [
+        {
+          "ticker": "HOOD",
+          "reason": "At least two comparable annual SEC revenue periods are required.",
+          "reasonCode": "insufficient_financial_history",
+          "suppressionStage": "sec_preflight"
+        },
+        {
+          "ticker": "UBER",
+          "reason": "At least two comparable annual SEC revenue periods are required.",
+          "reasonCode": "insufficient_financial_history",
+          "suppressionStage": "sec_preflight"
+        }
+      ],
+      "replaceable": [
+        {
+          "ticker": "DSGX",
+          "reason": "At least two comparable annual SEC revenue periods are required.",
+          "reasonCode": "insufficient_financial_history",
+          "suppressionStage": "sec_preflight"
+        },
+        {
+          "ticker": "CSIQ",
+          "reason": "At least two comparable annual SEC revenue periods are required.",
+          "reasonCode": "insufficient_financial_history",
+          "suppressionStage": "sec_preflight"
+        },
+        {
+          "ticker": "JOYY",
+          "reason": "At least two comparable annual SEC revenue periods are required.",
+          "reasonCode": "insufficient_financial_history",
+          "suppressionStage": "sec_preflight"
+        },
+        {
+          "ticker": "AHG",
+          "reason": "At least two comparable annual SEC revenue periods are required.",
+          "reasonCode": "insufficient_financial_history",
+          "suppressionStage": "sec_preflight"
+        },
+        {
+          "ticker": "AER",
+          "reason": "At least two comparable annual SEC revenue periods are required.",
+          "reasonCode": "insufficient_financial_history",
+          "suppressionStage": "sec_preflight"
+        },
+        {
+          "ticker": "KNOP",
+          "reason": "At least two comparable annual SEC revenue periods are required.",
+          "reasonCode": "insufficient_financial_history",
+          "suppressionStage": "sec_preflight"
+        },
+        {
+          "ticker": "JJSF",
+          "reason": "At least two comparable annual SEC revenue periods are required.",
+          "reasonCode": "insufficient_financial_history",
+          "suppressionStage": "sec_preflight"
+        },
+        {
+          "ticker": "JBSS",
+          "reason": "At least two comparable annual SEC revenue periods are required.",
+          "reasonCode": "insufficient_financial_history",
+          "suppressionStage": "sec_preflight"
+        }
+      ],
+      "suppressionReasonCounts": {
+        "insufficient_financial_history": 10
+      },
+      "suppressionStageCounts": {
+        "sec_preflight": 10
+      },
+      "ratedTickers": [],
+      "stoppedReason": "Market-data provider unavailable while processing AASE: You have run out of API credits for the day. 820 API credits were used, with the current limit being 800. Wait for the next day or consider switching to a paid plan that will remove daily limits at https://twelvedata.com/pricing | HTTP 429 | provider code 429",
+      "completedAt": "2026-12-23T16:34:25.332Z"
+    },
     "error": null
   },
   "marketConfigured": true,
