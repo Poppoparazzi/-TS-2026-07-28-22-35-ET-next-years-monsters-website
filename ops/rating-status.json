@@ -1,9 +1,9 @@
 {
-  "recordedAt": "2026-12-25T01:47:21.925Z",
+  "recordedAt": "2026-12-25T03:00:34.440Z",
   "productionReachable": true,
   "productionReadError": null,
-  "lastAttemptedAt": "2026-12-25T01:47:22.037Z",
-  "lastVerifiedRecordedAt": "2026-12-25T01:47:21.925Z",
+  "lastAttemptedAt": "2026-12-25T03:00:34.445Z",
+  "lastVerifiedRecordedAt": "2026-12-25T03:00:34.440Z",
   "healthStatus": 200,
   "universeStatus": 200,
   "startupStatus": 200,
@@ -27,283 +27,21 @@
   "quoteDelta": 0,
   "ratingPerQuoteDelta": null,
   "milestoneRegression": false,
-  "postMilestoneNoProgressStreak": 6,
+  "postMilestoneNoProgressStreak": 7,
   "postMilestoneStall": true,
   "postMilestoneStallThreshold": 3,
   "deployedCommit": "3a286d874494252ef23b05db9895277c43f7830b",
-  "repositoryHeadCommit": "2c301bc2ee387a17c76c522a227d37377491ecf0",
+  "repositoryHeadCommit": "d58ef2d6dfd1ac1b79327ac0d3f4c6858e1bc3e9",
   "backendDeployTargetCommit": "3a286d874494252ef23b05db9895277c43f7830b",
   "currentMainCommit": "3a286d874494252ef23b05db9895277c43f7830b",
   "staleDeployment": false,
   "ratingRecoveryDisabled": false,
   "needsRecovery": true,
   "ratingJob": {
-    "state": "completed",
-    "startedAt": "2026-12-25T01:43:05.040Z",
-    "completedAt": "2026-12-25T01:45:42.544Z",
-    "summary": {
-      "status": "partial",
-      "desiredTargetCount": 5000,
-      "alreadyRatedCount": 1568,
-      "remainingTargetCount": 3432,
-      "targetCount": 3432,
-      "candidateLimit": 5000,
-      "totalCandidatesExamined": 39,
-      "ratedCount": 0,
-      "protectedMustRepairCount": 2,
-      "replaceableCount": 37,
-      "replacementsAttempted": 37,
-      "finalUsableUniverse": 0,
-      "protectedMustRepair": [
-        {
-          "ticker": "HOOD",
-          "reason": "At least two comparable annual SEC revenue periods are required.",
-          "reasonCode": "insufficient_financial_history",
-          "suppressionStage": "sec_preflight"
-        },
-        {
-          "ticker": "UBER",
-          "reason": "At least two comparable annual SEC revenue periods are required.",
-          "reasonCode": "insufficient_financial_history",
-          "suppressionStage": "sec_preflight"
-        }
-      ],
-      "replaceable": [
-        {
-          "ticker": "CSIQ",
-          "reason": "At least two comparable annual SEC revenue periods are required.",
-          "reasonCode": "insufficient_financial_history",
-          "suppressionStage": "sec_preflight"
-        },
-        {
-          "ticker": "DSGX",
-          "reason": "At least two comparable annual SEC revenue periods are required.",
-          "reasonCode": "insufficient_financial_history",
-          "suppressionStage": "sec_preflight"
-        },
-        {
-          "ticker": "JOYY",
-          "reason": "At least two comparable annual SEC revenue periods are required.",
-          "reasonCode": "insufficient_financial_history",
-          "suppressionStage": "sec_preflight"
-        },
-        {
-          "ticker": "AHG",
-          "reason": "At least two comparable annual SEC revenue periods are required.",
-          "reasonCode": "insufficient_financial_history",
-          "suppressionStage": "sec_preflight"
-        },
-        {
-          "ticker": "AER",
-          "reason": "At least two comparable annual SEC revenue periods are required.",
-          "reasonCode": "insufficient_financial_history",
-          "suppressionStage": "sec_preflight"
-        },
-        {
-          "ticker": "KNOP",
-          "reason": "At least two comparable annual SEC revenue periods are required.",
-          "reasonCode": "insufficient_financial_history",
-          "suppressionStage": "sec_preflight"
-        },
-        {
-          "ticker": "JJSF",
-          "reason": "At least two comparable annual SEC revenue periods are required.",
-          "reasonCode": "insufficient_financial_history",
-          "suppressionStage": "sec_preflight"
-        },
-        {
-          "ticker": "JBSS",
-          "reason": "At least two comparable annual SEC revenue periods are required.",
-          "reasonCode": "insufficient_financial_history",
-          "suppressionStage": "sec_preflight"
-        },
-        {
-          "ticker": "AASE",
-          "reason": "Paid daily market history could not be persisted for AASE; refusing an immediate duplicate refresh.",
-          "reasonCode": "candidate_processing_error",
-          "suppressionStage": "candidate_processing"
-        },
-        {
-          "ticker": "NBP",
-          "reason": "At least two comparable annual SEC revenue periods are required.",
-          "reasonCode": "insufficient_financial_history",
-          "suppressionStage": "sec_preflight"
-        },
-        {
-          "ticker": "CPRT",
-          "reason": "At least two comparable annual SEC revenue periods are required.",
-          "reasonCode": "insufficient_financial_history",
-          "suppressionStage": "sec_preflight"
-        },
-        {
-          "ticker": "ACRG",
-          "reason": "At least two comparable annual SEC revenue periods are required.",
-          "reasonCode": "insufficient_financial_history",
-          "suppressionStage": "sec_preflight"
-        },
-        {
-          "ticker": "FSV",
-          "reason": "At least two comparable annual SEC revenue periods are required.",
-          "reasonCode": "insufficient_financial_history",
-          "suppressionStage": "sec_preflight"
-        },
-        {
-          "ticker": "BF-B",
-          "reason": "**symbol** or **figi** parameter is missing or invalid. Please provide a valid symbol according to API documentation: https://twelvedata.com/docs#reference-data | HTTP 404 | provider code 404",
-          "reasonCode": "candidate_processing_error",
-          "suppressionStage": "candidate_processing"
-        },
-        {
-          "ticker": "MOG-A",
-          "reason": "**symbol** or **figi** parameter is missing or invalid. Please provide a valid symbol according to API documentation: https://twelvedata.com/docs#reference-data | HTTP 404 | provider code 404",
-          "reasonCode": "candidate_processing_error",
-          "suppressionStage": "candidate_processing"
-        },
-        {
-          "ticker": "AOMC",
-          "reason": "At least two comparable annual SEC revenue periods are required.",
-          "reasonCode": "insufficient_financial_history",
-          "suppressionStage": "sec_preflight"
-        },
-        {
-          "ticker": "JKS",
-          "reason": "At least two comparable annual SEC revenue periods are required.",
-          "reasonCode": "insufficient_financial_history",
-          "suppressionStage": "sec_preflight"
-        },
-        {
-          "ticker": "MLR",
-          "reason": "At least two comparable annual SEC revenue periods are required.",
-          "reasonCode": "insufficient_financial_history",
-          "suppressionStage": "sec_preflight"
-        },
-        {
-          "ticker": "LEE",
-          "reason": "At least two comparable annual SEC revenue periods are required.",
-          "reasonCode": "insufficient_financial_history",
-          "suppressionStage": "sec_preflight"
-        },
-        {
-          "ticker": "GENC",
-          "reason": "At least two comparable annual SEC revenue periods are required.",
-          "reasonCode": "insufficient_financial_history",
-          "suppressionStage": "sec_preflight"
-        },
-        {
-          "ticker": "BRK-B",
-          "reason": "**symbol** or **figi** parameter is missing or invalid. Please provide a valid symbol according to API documentation: https://twelvedata.com/docs#reference-data | HTTP 404 | provider code 404",
-          "reasonCode": "candidate_processing_error",
-          "suppressionStage": "candidate_processing"
-        },
-        {
-          "ticker": "HRL",
-          "reason": "At least two comparable annual SEC revenue periods are required.",
-          "reasonCode": "insufficient_financial_history",
-          "suppressionStage": "sec_preflight"
-        },
-        {
-          "ticker": "JBHT",
-          "reason": "At least two comparable annual SEC revenue periods are required.",
-          "reasonCode": "insufficient_financial_history",
-          "suppressionStage": "sec_preflight"
-        },
-        {
-          "ticker": "INRE",
-          "reason": "This symbol is available starting with the Grow or Venture plan. Consider upgrading now at https://twelvedata.com/pricing | HTTP 404 | provider code 404",
-          "reasonCode": "candidate_processing_error",
-          "suppressionStage": "candidate_processing"
-        },
-        {
-          "ticker": "BH-A",
-          "reason": "**symbol** or **figi** parameter is missing or invalid. Please provide a valid symbol according to API documentation: https://twelvedata.com/docs#reference-data | HTTP 404 | provider code 404",
-          "reasonCode": "candidate_processing_error",
-          "suppressionStage": "candidate_processing"
-        },
-        {
-          "ticker": "J",
-          "reason": "At least two comparable annual SEC revenue periods are required.",
-          "reasonCode": "insufficient_financial_history",
-          "suppressionStage": "sec_preflight"
-        },
-        {
-          "ticker": "BFH",
-          "reason": "At least two comparable annual SEC revenue periods are required.",
-          "reasonCode": "insufficient_financial_history",
-          "suppressionStage": "sec_preflight"
-        },
-        {
-          "ticker": "CLPR",
-          "reason": "At least two comparable annual SEC revenue periods are required.",
-          "reasonCode": "insufficient_financial_history",
-          "suppressionStage": "sec_preflight"
-        },
-        {
-          "ticker": "ANVI",
-          "reason": "At least two comparable annual SEC revenue periods are required.",
-          "reasonCode": "insufficient_financial_history",
-          "suppressionStage": "sec_preflight"
-        },
-        {
-          "ticker": "IMXI",
-          "reason": "At least two comparable annual SEC revenue periods are required.",
-          "reasonCode": "insufficient_financial_history",
-          "suppressionStage": "sec_preflight"
-        },
-        {
-          "ticker": "HAPN",
-          "reason": "At least two comparable annual SEC revenue periods are required.",
-          "reasonCode": "insufficient_financial_history",
-          "suppressionStage": "sec_preflight"
-        },
-        {
-          "ticker": "DJCO",
-          "reason": "At least two comparable annual SEC revenue periods are required.",
-          "reasonCode": "insufficient_financial_history",
-          "suppressionStage": "sec_preflight"
-        },
-        {
-          "ticker": "ARMK",
-          "reason": "At least two comparable annual SEC revenue periods are required.",
-          "reasonCode": "insufficient_financial_history",
-          "suppressionStage": "sec_preflight"
-        },
-        {
-          "ticker": "CWEN",
-          "reason": "At least two comparable annual SEC revenue periods are required.",
-          "reasonCode": "insufficient_financial_history",
-          "suppressionStage": "sec_preflight"
-        },
-        {
-          "ticker": "CRD-A",
-          "reason": "**symbol** or **figi** parameter is missing or invalid. Please provide a valid symbol according to API documentation: https://twelvedata.com/docs#reference-data | HTTP 404 | provider code 404",
-          "reasonCode": "candidate_processing_error",
-          "suppressionStage": "candidate_processing"
-        },
-        {
-          "ticker": "BRBS",
-          "reason": "At least two comparable annual SEC revenue periods are required.",
-          "reasonCode": "insufficient_financial_history",
-          "suppressionStage": "sec_preflight"
-        },
-        {
-          "ticker": "LAWR",
-          "reason": "You are not authorized to access OCEA data. Please visit and follow the instructions at https://twelvedata.com/account/add-ons to request access. | HTTP 404 | provider code 404",
-          "reasonCode": "candidate_processing_error",
-          "suppressionStage": "candidate_processing"
-        }
-      ],
-      "suppressionReasonCounts": {
-        "insufficient_financial_history": 31,
-        "candidate_processing_error": 8
-      },
-      "suppressionStageCounts": {
-        "sec_preflight": 31,
-        "candidate_processing": 8
-      },
-      "ratedTickers": [],
-      "stoppedReason": "Candidate reserve exhausted before 3432 verified ratings were produced.",
-      "completedAt": "2026-12-25T01:45:42.539Z"
-    },
+    "state": "pending",
+    "startedAt": null,
+    "completedAt": null,
+    "summary": null,
     "error": null
   },
   "marketConfigured": true,
