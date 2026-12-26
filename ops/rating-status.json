@@ -1,9 +1,9 @@
 {
-  "recordedAt": "2026-12-26T20:48:47.542Z",
+  "recordedAt": "2026-12-26T23:03:41.380Z",
   "productionReachable": true,
   "productionReadError": null,
-  "lastAttemptedAt": "2026-12-26T20:48:47.646Z",
-  "lastVerifiedRecordedAt": "2026-12-26T20:48:47.542Z",
+  "lastAttemptedAt": "2026-12-26T23:03:41.461Z",
+  "lastVerifiedRecordedAt": "2026-12-26T23:03:41.380Z",
   "healthStatus": 200,
   "universeStatus": 200,
   "startupStatus": 200,
@@ -27,11 +27,11 @@
   "quoteDelta": 0,
   "ratingPerQuoteDelta": null,
   "milestoneRegression": false,
-  "postMilestoneNoProgressStreak": 21,
+  "postMilestoneNoProgressStreak": 22,
   "postMilestoneStall": true,
   "postMilestoneStallThreshold": 3,
   "deployedCommit": "3a286d874494252ef23b05db9895277c43f7830b",
-  "repositoryHeadCommit": "07dbdb056e46976a17589b5204b5097ec007b136",
+  "repositoryHeadCommit": "bc8f87d9bee9acd6fee1ce27d447b89f97677cd7",
   "backendDeployTargetCommit": "3a286d874494252ef23b05db9895277c43f7830b",
   "currentMainCommit": "3a286d874494252ef23b05db9895277c43f7830b",
   "staleDeployment": false,
@@ -39,8 +39,8 @@
   "needsRecovery": true,
   "ratingJob": {
     "state": "completed",
-    "startedAt": "2026-12-26T20:37:35.152Z",
-    "completedAt": "2026-12-26T20:39:31.452Z",
+    "startedAt": "2026-12-26T22:59:40.836Z",
+    "completedAt": "2026-12-26T23:02:17.251Z",
     "summary": {
       "status": "partial",
       "desiredTargetCount": 5000,
@@ -302,7 +302,7 @@
       },
       "ratedTickers": [],
       "stoppedReason": "Candidate reserve exhausted before 3432 verified ratings were produced.",
-      "completedAt": "2026-12-26T20:39:31.448Z"
+      "completedAt": "2026-12-26T23:02:17.248Z"
     },
     "error": null
   },
