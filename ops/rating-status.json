@@ -1,9 +1,9 @@
 {
-  "recordedAt": "2026-12-26T19:26:26.182Z",
+  "recordedAt": "2026-12-26T20:48:47.542Z",
   "productionReachable": true,
   "productionReadError": null,
-  "lastAttemptedAt": "2026-12-26T19:26:26.257Z",
-  "lastVerifiedRecordedAt": "2026-12-26T19:26:26.182Z",
+  "lastAttemptedAt": "2026-12-26T20:48:47.646Z",
+  "lastVerifiedRecordedAt": "2026-12-26T20:48:47.542Z",
   "healthStatus": 200,
   "universeStatus": 200,
   "startupStatus": 200,
@@ -27,11 +27,11 @@
   "quoteDelta": 0,
   "ratingPerQuoteDelta": null,
   "milestoneRegression": false,
-  "postMilestoneNoProgressStreak": 20,
+  "postMilestoneNoProgressStreak": 21,
   "postMilestoneStall": true,
   "postMilestoneStallThreshold": 3,
   "deployedCommit": "3a286d874494252ef23b05db9895277c43f7830b",
-  "repositoryHeadCommit": "1abf6e8ccd6a06d1b2d4d5cd70872b4b04e37f49",
+  "repositoryHeadCommit": "07dbdb056e46976a17589b5204b5097ec007b136",
   "backendDeployTargetCommit": "3a286d874494252ef23b05db9895277c43f7830b",
   "currentMainCommit": "3a286d874494252ef23b05db9895277c43f7830b",
   "staleDeployment": false,
@@ -39,8 +39,8 @@
   "needsRecovery": true,
   "ratingJob": {
     "state": "completed",
-    "startedAt": "2026-12-26T19:23:05.239Z",
-    "completedAt": "2026-12-26T19:25:32.847Z",
+    "startedAt": "2026-12-26T20:37:35.152Z",
+    "completedAt": "2026-12-26T20:39:31.452Z",
     "summary": {
       "status": "partial",
       "desiredTargetCount": 5000,
@@ -184,13 +184,13 @@
           "suppressionStage": "sec_preflight"
         },
         {
-          "ticker": "BRK-B",
+          "ticker": "BH-A",
           "reason": "**symbol** or **figi** parameter is missing or invalid. Please provide a valid symbol according to API documentation: https://twelvedata.com/docs#reference-data | HTTP 404 | provider code 404",
           "reasonCode": "candidate_processing_error",
           "suppressionStage": "candidate_processing"
         },
         {
-          "ticker": "BH-A",
+          "ticker": "BRK-B",
           "reason": "**symbol** or **figi** parameter is missing or invalid. Please provide a valid symbol according to API documentation: https://twelvedata.com/docs#reference-data | HTTP 404 | provider code 404",
           "reasonCode": "candidate_processing_error",
           "suppressionStage": "candidate_processing"
@@ -220,13 +220,13 @@
           "suppressionStage": "candidate_processing"
         },
         {
-          "ticker": "BFH",
+          "ticker": "HAPN",
           "reason": "At least two comparable annual SEC revenue periods are required.",
           "reasonCode": "insufficient_financial_history",
           "suppressionStage": "sec_preflight"
         },
         {
-          "ticker": "HAPN",
+          "ticker": "BFH",
           "reason": "At least two comparable annual SEC revenue periods are required.",
           "reasonCode": "insufficient_financial_history",
           "suppressionStage": "sec_preflight"
@@ -302,7 +302,7 @@
       },
       "ratedTickers": [],
       "stoppedReason": "Candidate reserve exhausted before 3432 verified ratings were produced.",
-      "completedAt": "2026-12-26T19:25:32.843Z"
+      "completedAt": "2026-12-26T20:39:31.448Z"
     },
     "error": null
   },
