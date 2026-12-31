@@ -1,9 +1,9 @@
 {
-  "recordedAt": "2026-12-30T21:16:40.876Z",
+  "recordedAt": "2026-12-31T00:44:13.485Z",
   "productionReachable": true,
   "productionReadError": null,
-  "lastAttemptedAt": "2026-12-30T21:16:40.882Z",
-  "lastVerifiedRecordedAt": "2026-12-30T21:16:40.876Z",
+  "lastAttemptedAt": "2026-12-31T00:44:13.490Z",
+  "lastVerifiedRecordedAt": "2026-12-31T00:44:13.485Z",
   "healthStatus": 200,
   "universeStatus": 200,
   "startupStatus": 200,
@@ -12,10 +12,10 @@
   "aaplRatingTier": "NOT YET RATED",
   "ratingRouteMissing": false,
   "examinedCount": 5000,
-  "secCompleteCount": 3058,
-  "secEvidenceReadyCount": 2634,
-  "failedCount": 22,
-  "unresolvedCount": 232,
+  "secCompleteCount": 3057,
+  "secEvidenceReadyCount": 2635,
+  "failedCount": 21,
+  "unresolvedCount": 230,
   "quoteCompleteCount": 1565,
   "ratingCompleteCount": 1565,
   "fullyCompleteCount": 1565,
@@ -27,21 +27,89 @@
   "quoteDelta": 0,
   "ratingPerQuoteDelta": null,
   "milestoneRegression": false,
-  "postMilestoneNoProgressStreak": 50,
+  "postMilestoneNoProgressStreak": 51,
   "postMilestoneStall": true,
   "postMilestoneStallThreshold": 3,
   "deployedCommit": "3a286d874494252ef23b05db9895277c43f7830b",
-  "repositoryHeadCommit": "969361cd8fd56fab66b390ff2fb13426859957fb",
+  "repositoryHeadCommit": "8b38fc4a567edb023eb56d2375faed9a7021db9f",
   "backendDeployTargetCommit": "3a286d874494252ef23b05db9895277c43f7830b",
   "currentMainCommit": "3a286d874494252ef23b05db9895277c43f7830b",
   "staleDeployment": false,
   "ratingRecoveryDisabled": false,
   "needsRecovery": true,
   "ratingJob": {
-    "state": "pending",
-    "startedAt": null,
-    "completedAt": null,
-    "summary": null,
+    "state": "completed",
+    "startedAt": "2026-12-31T00:38:25.057Z",
+    "completedAt": "2026-12-31T00:39:50.162Z",
+    "summary": {
+      "status": "partial",
+      "desiredTargetCount": 5000,
+      "alreadyRatedCount": 1565,
+      "remainingTargetCount": 3435,
+      "targetCount": 3435,
+      "candidateLimit": 5000,
+      "totalCandidatesExamined": 8,
+      "ratedCount": 0,
+      "protectedMustRepairCount": 2,
+      "replaceableCount": 5,
+      "replacementsAttempted": 5,
+      "finalUsableUniverse": 0,
+      "protectedMustRepair": [
+        {
+          "ticker": "HOOD",
+          "reason": "At least two comparable annual SEC revenue periods are required.",
+          "reasonCode": "insufficient_financial_history",
+          "suppressionStage": "sec_preflight"
+        },
+        {
+          "ticker": "UBER",
+          "reason": "At least two comparable annual SEC revenue periods are required.",
+          "reasonCode": "insufficient_financial_history",
+          "suppressionStage": "sec_preflight"
+        }
+      ],
+      "replaceable": [
+        {
+          "ticker": "DSGX",
+          "reason": "At least two comparable annual SEC revenue periods are required.",
+          "reasonCode": "insufficient_financial_history",
+          "suppressionStage": "sec_preflight"
+        },
+        {
+          "ticker": "CSIQ",
+          "reason": "At least two comparable annual SEC revenue periods are required.",
+          "reasonCode": "insufficient_financial_history",
+          "suppressionStage": "sec_preflight"
+        },
+        {
+          "ticker": "JOYY",
+          "reason": "At least two comparable annual SEC revenue periods are required.",
+          "reasonCode": "insufficient_financial_history",
+          "suppressionStage": "sec_preflight"
+        },
+        {
+          "ticker": "AHG",
+          "reason": "At least two comparable annual SEC revenue periods are required.",
+          "reasonCode": "insufficient_financial_history",
+          "suppressionStage": "sec_preflight"
+        },
+        {
+          "ticker": "AER",
+          "reason": "At least two comparable annual SEC revenue periods are required.",
+          "reasonCode": "insufficient_financial_history",
+          "suppressionStage": "sec_preflight"
+        }
+      ],
+      "suppressionReasonCounts": {
+        "insufficient_financial_history": 7
+      },
+      "suppressionStageCounts": {
+        "sec_preflight": 7
+      },
+      "ratedTickers": [],
+      "stoppedReason": "Upstream transport unavailable while processing JJSF: The operation was aborted due to timeout",
+      "completedAt": "2026-12-31T00:39:50.158Z"
+    },
     "error": null
   },
   "marketConfigured": true,
